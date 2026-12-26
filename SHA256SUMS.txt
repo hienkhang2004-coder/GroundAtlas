@@ -1,2 +1,2 @@
-b3f630420350c9bcecbd2cedf8a39e97494768d8508445abbd717954798a2989  GroundAtlas-Desktop-2.6.0-Setup.exe
-bfd6073a14a66c20e92bc3cb34197480dedb472207d06d2476266ef35ec366a5  GroundAtlas-Desktop-2.6.0-Portable-Win64.zip
+934d6c8a1c73462e74cd88d4a1beff520c6ead253ce3c21952926f9872577054  GroundAtlas-Desktop-2.6.1-Setup.exe
+dd7f577167abef42c9e90fac456b11866da0351f6c2c58a69babfc4187e4011f  GroundAtlas-Desktop-2.6.1-Portable-Win64.zip

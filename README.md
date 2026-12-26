@@ -1,15 +1,15 @@
 # GroundAtlas — Phần mềm Phân tích Khu đất Kiến trúc (Miễn phí 100%)
 
-> **Miễn phí 100% cho cộng đồng Kiến trúc & Quy hoạch (`v2.6.0`)!**
+> **Miễn phí 100% cho cộng đồng Kiến trúc & Quy hoạch (`v2.6.1`)!**
 > Toàn bộ tính năng **GroundAtlas Desktop (C++20 / Qt 6.8 / OpenGL 3.3 / MapLibre Native)** và **GroundAtlas Web** đều đã mở khóa trọn vẹn — **không cần mã bản quyền, không giới hạn xuất file**.
 
 <p align="center">
-  <a href="https://github.com/hienkhang2004-coder/GroundAtlas/raw/main/GroundAtlas-Desktop-2.6.0-Setup.exe">
-    <strong>⬇ Tải bản cài Windows x64 miễn phí (v2.6.0 · 48.17 MB)</strong>
+  <a href="https://github.com/hienkhang2004-coder/GroundAtlas/raw/main/GroundAtlas-Desktop-2.6.1-Setup.exe">
+    <strong>⬇ Tải bản cài Windows x64 miễn phí (v2.6.1 · 48.18 MB)</strong>
   </a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://github.com/hienkhang2004-coder/GroundAtlas/raw/main/GroundAtlas-Desktop-2.6.0-Portable-Win64.zip">
-    <strong>📦 Bản Portable (.zip · 58.01 MB)</strong>
+  <a href="https://github.com/hienkhang2004-coder/GroundAtlas/raw/main/GroundAtlas-Desktop-2.6.1-Portable-Win64.zip">
+    <strong>📦 Bản Portable (.zip · 58.03 MB)</strong>
   </a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="https://groundatlas.groundatlas.workers.dev/">
@@ -31,9 +31,10 @@
 
 ## Toàn bộ tính năng mở khóa 100% miễn phí
 
-### GroundAtlas Desktop Native `v2.6.0` (Windows x64 · 0% Electron / 0% WebView)
-- **Mới ở `v2.6.0` — 12 Phong cách Diễn họa 3D đa sắc & viền nét kiến trúc:** Băng hà, Mô hình gỗ, Gốm lam, Đầm phá, Giấy điệp, Hoàng hôn, Bauhaus (Đỏ · Vàng · Lam), In báo, Bản vẽ xanh (Cyanotype), Đồng oxy hóa, Mùa lúa chín, Tím cực quang — phối màu đa sắc cố định theo từng công trình + dựng cạnh viền mực 3D trực tiếp bằng OpenGL.
-- **Mới ở `v2.6.0` — Nhập ranh khu đất theo tọa độ VN-2000 (đủ 63 tỉnh thành):** dán trực tiếp bảng tọa độ góc ranh từ Sổ đỏ / Trích đo / Excel (tự nhận biết đảo trục X/Y) hoặc mở file AutoCAD `.DXF` / `.CSV` / `.TXT`, quy đổi chuẩn 7 tham số Helmert (QĐ 05/2007/QĐ-BTNMT), đo sẵn diện tích & kích thước cạnh và tự bay bản đồ tới khu đất.
+### GroundAtlas Desktop Native `v2.6.1` (Windows x64 · 0% Electron / 0% WebView)
+- **Mới ở `v2.6.1` — Nâng cấp lớn xuất SketchUp `.SKP` chuẩn render & Vá ổn định GPU:** bổ sung tum kỹ thuật mái, mái dốc nhà thấp tầng, băng kính mặt đứng quanh khu đất, đèn đường, vạch kẻ đường, mũi tên Bắc & thước tỉ lệ (tự ẩn theo Scene); vá triệt để báo giả `basemap-timeout`, `crash-sentinel` trên card RTX và lỗi màn hình đen Intel `GL_INVALID_ENUM 1280`.
+- **12 Phong cách Diễn họa 3D đa sắc & viền nét kiến trúc:** Băng hà, Mô hình gỗ, Gốm lam, Đầm phá, Giấy điệp, Hoàng hôn, Bauhaus (Đỏ · Vàng · Lam), In báo, Bản vẽ xanh (Cyanotype), Đồng oxy hóa, Mùa lúa chín, Tím cực quang — phối màu đa sắc cố định theo từng công trình + dựng cạnh viền mực 3D trực tiếp bằng OpenGL.
+- **Nhập ranh khu đất theo tọa độ VN-2000 (đủ 63 tỉnh thành):** dán trực tiếp bảng tọa độ góc ranh từ Sổ đỏ / Trích đo / Excel (tự nhận biết đảo trục X/Y) hoặc mở file AutoCAD `.DXF` / `.CSV` / `.TXT`, quy đổi chuẩn 7 tham số Helmert (QĐ 05/2007/QĐ-BTNMT), đo sẵn diện tích & kích thước cạnh và tự bay bản đồ tới khu đất.
 - **Thuần mã máy C++20 / OpenGL 3.3 (180–500 Hz):** khởi động tức thì, chạy trực tiếp trên GPU Windows, đổ bóng mềm Poisson PCF **4096px** và bầu trời vật lý giờ vàng mượt từng phút.
 - **Nạp khu đất OpenStreetMap toàn cầu siêu tốc (~2 giây):** tích hợp OSM REST API v0.6 + tự chia lưới 2×2 cho khu vực dày đặc + 4 máy chủ Overpass dự phòng.
 - **Xưởng xuất file Kiến trúc & Render toàn diện (Mở khóa 100%):**
@@ -52,9 +53,9 @@
 
 ## Cài đặt & Nâng cấp (Windows 10 / 11 64-bit)
 
-- Nếu máy bạn đang cài bản `2.3.x`, `2.4.0` hoặc `2.5.0`: chỉ cần tải bộ cài **`v2.6.0`** bên dưới và cài đè — ứng dụng tự giữ toàn bộ dự án đang có.
-- **Tùy chọn 1 — Bộ cài tiêu chuẩn (Khuyên dùng, 48.17 MB):** Tải [`GroundAtlas-Desktop-2.6.0-Setup.exe`](https://github.com/hienkhang2004-coder/GroundAtlas/raw/main/GroundAtlas-Desktop-2.6.0-Setup.exe) và chạy trực tiếp (không cần quyền Admin, tự tạo shortcut Desktop, Start Menu & liên kết file `.gatlas`).
-- **Tùy chọn 2 — Bản Portable không cần cài đặt (58.01 MB):** Tải [`GroundAtlas-Desktop-2.6.0-Portable-Win64.zip`](https://github.com/hienkhang2004-coder/GroundAtlas/raw/main/GroundAtlas-Desktop-2.6.0-Portable-Win64.zip) → giải nén → mở `GroundAtlas.exe` chạy ngay.
+- Nếu máy bạn đang cài bản `2.3.x`, `2.4.0`, `2.5.0` hoặc `2.6.0`: chỉ cần tải bộ cài **`v2.6.1`** bên dưới và cài đè — ứng dụng tự giữ toàn bộ dự án đang có.
+- **Tùy chọn 1 — Bộ cài tiêu chuẩn (Khuyên dùng, 48.18 MB):** Tải [`GroundAtlas-Desktop-2.6.1-Setup.exe`](https://github.com/hienkhang2004-coder/GroundAtlas/raw/main/GroundAtlas-Desktop-2.6.1-Setup.exe) và chạy trực tiếp (không cần quyền Admin, tự tạo shortcut Desktop, Start Menu & liên kết file `.gatlas`).
+- **Tùy chọn 2 — Bản Portable không cần cài đặt (58.03 MB):** Tải [`GroundAtlas-Desktop-2.6.1-Portable-Win64.zip`](https://github.com/hienkhang2004-coder/GroundAtlas/raw/main/GroundAtlas-Desktop-2.6.1-Portable-Win64.zip) → giải nén → mở `GroundAtlas.exe` chạy ngay.
 
 ### 🛡️ Lưu ý khi Windows hiện cảnh báo xanh (Windows SmartScreen)
 
@@ -66,8 +67,8 @@ Vì **GroundAtlas Desktop** là dự án cộng đồng phi lợi nhuận độc
 
 | Tệp phát hành | Dung lượng | Mã băm `SHA-256` ([`SHA256SUMS.txt`](SHA256SUMS.txt)) | Kiểm tra |
 |---|---:|---|---|
-| `GroundAtlas-Desktop-2.5.0-Setup.exe` | 48.12 MB | `fecdb38daee3c95ee40d299901c9bf8d4eead65b23b90f0c82023d651c371240` | [VirusTotal ↗](https://www.virustotal.com/gui/file/fecdb38daee3c95ee40d299901c9bf8d4eead65b23b90f0c82023d651c371240) |
-| `GroundAtlas-Desktop-2.5.0-Portable-Win64.zip` | 57.94 MB | `4b55843209c7f50d4a8f103200bb367d4e9082e856c29f846ba1f678bf4d3ed2` | [VirusTotal ↗](https://www.virustotal.com/gui/file/4b55843209c7f50d4a8f103200bb367d4e9082e856c29f846ba1f678bf4d3ed2) |
+| `GroundAtlas-Desktop-2.6.1-Setup.exe` | 48.18 MB | `934d6c8a1c73462e74cd88d4a1beff520c6ead253ce3c21952926f9872577054` | [VirusTotal ↗](https://www.virustotal.com/gui/file/934d6c8a1c73462e74cd88d4a1beff520c6ead253ce3c21952926f9872577054) |
+| `GroundAtlas-Desktop-2.6.1-Portable-Win64.zip` | 58.03 MB | `dd7f577167abef42c9e90fac456b11866da0351f6c2c58a69babfc4187e4011f` | [VirusTotal ↗](https://www.virustotal.com/gui/file/dd7f577167abef42c9e90fac456b11866da0351f6c2c58a69babfc4187e4011f) |
 
 ---
 
