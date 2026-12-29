@@ -1,15 +1,15 @@
 # GroundAtlas — Phần mềm Phân tích Khu đất Kiến trúc (Miễn phí 100%)
 
-> **Miễn phí 100% cho cộng đồng Kiến trúc & Quy hoạch (`v2.6.2`)!**
+> **Miễn phí 100% cho cộng đồng Kiến trúc & Quy hoạch (`v2.6.3`)!**
 > Toàn bộ tính năng **GroundAtlas Desktop (C++20 / Qt 6.8 / OpenGL 3.3 / MapLibre Native)** và **GroundAtlas Web** đều đã mở khóa trọn vẹn — **không cần mã bản quyền, không giới hạn xuất file**.
 
 <p align="center">
-  <a href="https://github.com/hienkhang2004-coder/GroundAtlas/raw/main/GroundAtlas-Desktop-2.6.2-Setup.exe">
-    <strong>⬇ Tải bản cài Windows x64 miễn phí (v2.6.2 · 48.20 MB)</strong>
+  <a href="https://github.com/hienkhang2004-coder/GroundAtlas/raw/main/GroundAtlas-Desktop-2.6.3-Setup.exe">
+    <strong>⬇ Tải bản cài Windows x64 miễn phí (v2.6.3 · 48.21 MB)</strong>
   </a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://github.com/hienkhang2004-coder/GroundAtlas/raw/main/GroundAtlas-Desktop-2.6.2-Portable-Win64.zip">
-    <strong>📦 Bản Portable (.zip · 58.05 MB)</strong>
+  <a href="https://github.com/hienkhang2004-coder/GroundAtlas/raw/main/GroundAtlas-Desktop-2.6.3-Portable-Win64.zip">
+    <strong>📦 Bản Portable (.zip · 58.09 MB)</strong>
   </a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="https://groundatlas.groundatlas.workers.dev/">
@@ -31,8 +31,12 @@
 
 ## Toàn bộ tính năng mở khóa 100% miễn phí
 
-### GroundAtlas Desktop Native `v2.6.2` (Windows x64 · 0% Electron / 0% WebView)
-- **Mới ở `v2.6.2` — Nâng cấp toàn diện bộ đọc GeoJSON Quy hoạch:** tự đồng bộ và lên màu ngay khi nạp GeoJSON vai trò `Quy hoạch` ở mục Lớp dữ liệu; đọc đủ mọi kiểu tên cột mã đất VN không phân biệt hoa/thường/dấu (`KYHIEU`, `LOAIDAT`, `MA_DAT`, `MUC_DICH`, `CHUC_NANG`…), tôn trọng màu gốc (`fill`/`color`), ghép nhãn `Point` trong lòng ô đất, hỗ trợ `GeometryCollection`, VN-2000 đủ 63 tỉnh (tự sửa đảo trục X/Y) và Web Mercator `EPSG:3857`.
+### GroundAtlas Desktop Native `v2.6.3` (Windows x64 · 0% Electron / 0% WebView)
+- **Mới ở `v2.6.3` — Quy hoạch phân loại đủ mã đất, Bảng chú giải ngoài & Quản lý nhiều lớp GeoJSON (GIS / Earth Engine):**
+  - **Phân loại đầy đủ mã đất quy hoạch VN & chú giải tới 16 loại đất:** ưu tiên nhận diện chính xác Y tế (`YT`), Giáo dục (`GD`), Thể dục thể thao (`TDTT`), Công nghiệp/CCN (`CN`), Nông nghiệp/SXN (`NN`), ANQP, Tôn giáo (`TON`), HTKT/XLNT, Cây xanh (`CX`), Mặt nước (`MN`), Giao thông (`GT`) trước nhóm Công cộng (`CC`); hiển thị đủ tên tiếng Việt & `%` diện tích.
+  - **Điều khiển nhãn chống đè chữ & Bảng chú giải bên ngoài:** chọn chế độ nhãn (`Tự động` tự ẩn khi `> 25` lô nhỏ, `Tắt`, `Chỉ mã đất`, `Mã + chiều cao`), chỉnh cỡ chữ `5.5–16 pt`, lọc chống chồng chéo ưu tiên lô lớn; chọn vị trí chú giải (`Bảng ngoài bên phải`, `Thanh chú giải dưới` tự xuống dòng, hoặc `Ẩn`).
+  - **Lớp tùy chỉnh (GIS / Google Earth Engine) & quản lý độc lập từng file GeoJSON:** thêm vai trò thứ 8 `Lớp tùy chỉnh (GIS / GEE)` tự nhận diện màu ngập lụt/nhiệt/NDVI; hỗ trợ bật/tắt checkbox, đổi màu, chỉnh độ mờ (`10–100%`) và đẩy lên/xuống thứ tự chồng lớp cho từng file GeoJSON riêng lẻ.
+- **Bộ đọc GeoJSON Quy hoạch toàn diện (`v2.6.2`):** tự đồng bộ và lên màu ngay khi nạp GeoJSON vai trò `Quy hoạch` ở mục Lớp dữ liệu; đọc đủ mọi kiểu tên cột mã đất VN không phân biệt hoa/thường/dấu (`KYHIEU`, `LOAIDAT`, `MA_DAT`, `MUC_DICH`, `CHUC_NANG`…), tôn trọng màu gốc (`fill`/`color`), ghép nhãn `Point` trong lòng ô đất, hỗ trợ `GeometryCollection`, VN-2000 đủ 63 tỉnh (tự sửa đảo trục X/Y) và Web Mercator `EPSG:3857`.
 - **Nâng cấp lớn xuất SketchUp `.SKP` chuẩn render & Vá ổn định GPU (`v2.6.1`):** bổ sung tum kỹ thuật mái, mái dốc nhà thấp tầng, băng kính mặt đứng quanh khu đất, đèn đường, vạch kẻ đường, mũi tên Bắc & thước tỉ lệ (tự ẩn theo Scene); vá triệt để báo giả `basemap-timeout`, `crash-sentinel` trên card RTX và lỗi màn hình đen Intel `GL_INVALID_ENUM 1280`.
 - **12 Phong cách Diễn họa 3D đa sắc & viền nét kiến trúc:** Băng hà, Mô hình gỗ, Gốm lam, Đầm phá, Giấy điệp, Hoàng hôn, Bauhaus (Đỏ · Vàng · Lam), In báo, Bản vẽ xanh (Cyanotype), Đồng oxy hóa, Mùa lúa chín, Tím cực quang — phối màu đa sắc cố định theo từng công trình + dựng cạnh viền mực 3D trực tiếp bằng OpenGL.
 - **Nhập ranh khu đất theo tọa độ VN-2000 (đủ 63 tỉnh thành):** dán trực tiếp bảng tọa độ góc ranh từ Sổ đỏ / Trích đo / Excel (tự nhận biết đảo trục X/Y) hoặc mở file AutoCAD `.DXF` / `.CSV` / `.TXT`, quy đổi chuẩn 7 tham số Helmert (QĐ 05/2007/QĐ-BTNMT), đo sẵn diện tích & kích thước cạnh và tự bay bản đồ tới khu đất.
@@ -54,9 +58,9 @@
 
 ## Cài đặt & Nâng cấp (Windows 10 / 11 64-bit)
 
-- Nếu máy bạn đang cài bản `2.3.x`, `2.4.0`, `2.5.0`, `2.6.0` hoặc `2.6.1`: chỉ cần tải bộ cài **`v2.6.2`** bên dưới và cài đè — ứng dụng tự giữ toàn bộ dự án đang có.
-- **Tùy chọn 1 — Bộ cài tiêu chuẩn (Khuyên dùng, 48.20 MB):** Tải [`GroundAtlas-Desktop-2.6.2-Setup.exe`](https://github.com/hienkhang2004-coder/GroundAtlas/raw/main/GroundAtlas-Desktop-2.6.2-Setup.exe) và chạy trực tiếp (không cần quyền Admin, tự tạo shortcut Desktop, Start Menu & liên kết file `.gatlas`).
-- **Tùy chọn 2 — Bản Portable không cần cài đặt (58.05 MB):** Tải [`GroundAtlas-Desktop-2.6.2-Portable-Win64.zip`](https://github.com/hienkhang2004-coder/GroundAtlas/raw/main/GroundAtlas-Desktop-2.6.2-Portable-Win64.zip) → giải nén → mở `GroundAtlas.exe` chạy ngay.
+- Nếu máy bạn đang cài bản `2.3.x`, `2.4.0`, `2.5.0`, `2.6.0`, `2.6.1` hoặc `2.6.2`: chỉ cần tải bộ cài **`v2.6.3`** bên dưới và cài đè — ứng dụng tự giữ toàn bộ dự án đang có.
+- **Tùy chọn 1 — Bộ cài tiêu chuẩn (Khuyên dùng, 48.21 MB):** Tải [`GroundAtlas-Desktop-2.6.3-Setup.exe`](https://github.com/hienkhang2004-coder/GroundAtlas/raw/main/GroundAtlas-Desktop-2.6.3-Setup.exe) và chạy trực tiếp (không cần quyền Admin, tự tạo shortcut Desktop, Start Menu & liên kết file `.gatlas`).
+- **Tùy chọn 2 — Bản Portable không cần cài đặt (58.09 MB):** Tải [`GroundAtlas-Desktop-2.6.3-Portable-Win64.zip`](https://github.com/hienkhang2004-coder/GroundAtlas/raw/main/GroundAtlas-Desktop-2.6.3-Portable-Win64.zip) → giải nén → mở `GroundAtlas.exe` chạy ngay.
 
 ### 🛡️ Lưu ý khi Windows hiện cảnh báo xanh (Windows SmartScreen)
 
@@ -68,8 +72,8 @@ Vì **GroundAtlas Desktop** là dự án cộng đồng phi lợi nhuận độc
 
 | Tệp phát hành | Dung lượng | Mã băm `SHA-256` ([`SHA256SUMS.txt`](SHA256SUMS.txt)) | Kiểm tra |
 |---|---:|---|---|
-| `GroundAtlas-Desktop-2.6.2-Setup.exe` | 48.20 MB | `47d076495470abffa7d7f9679d386303deb2487cc8cbade88b78ab21dcbe6e4f` | [VirusTotal ↗](https://www.virustotal.com/gui/file/47d076495470abffa7d7f9679d386303deb2487cc8cbade88b78ab21dcbe6e4f) |
-| `GroundAtlas-Desktop-2.6.2-Portable-Win64.zip` | 58.05 MB | `7fd66303c61d904b13d9f6ff8678e93172323d83b65dc2635c6f1ab56c98eab7` | [VirusTotal ↗](https://www.virustotal.com/gui/file/7fd66303c61d904b13d9f6ff8678e93172323d83b65dc2635c6f1ab56c98eab7) |
+| `GroundAtlas-Desktop-2.6.3-Setup.exe` | 48.21 MB | `9e79e117435bf1ab0e513c73edb4d43bf9a285f7d8819b7a0b03c0a704321be8` | [VirusTotal ↗](https://www.virustotal.com/gui/file/9e79e117435bf1ab0e513c73edb4d43bf9a285f7d8819b7a0b03c0a704321be8) |
+| `GroundAtlas-Desktop-2.6.3-Portable-Win64.zip` | 58.09 MB | `5f602effac77aa2d33becb6bd3b9e202c97ea0ca96145f1cd1a4ea114134b852` | [VirusTotal ↗](https://www.virustotal.com/gui/file/5f602effac77aa2d33becb6bd3b9e202c97ea0ca96145f1cd1a4ea114134b852) |
 
 ---
 
